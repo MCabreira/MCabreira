@@ -6,11 +6,11 @@
 
 <a href="https://www.linkedin.com/in/marciocabreira/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="28"></a>
 <a href="https://aws.amazon.com/pt/blogs/aws-brasil/saiba-porque-a-natura-migrou-seus-clusters-kubernetes-para-eks"><img src="assets/btn-aws.svg" alt="Case no blog da AWS" height="28"></a>
-<a href="#produto-que-estou-construindo"><img src="assets/btn-beautypro.svg" alt="BeautyPro" height="28"></a>
+<a href="#produtos-que-estou-construindo"><img src="assets/btn-produtos.svg" alt="Produtos" height="28"></a>
 
 </div>
 
-Comecei em 2004 instalando servidores e passei **mais de 8 anos como SRE** nos sistemas da Natura. Hoje cuido da arquitetura de plataforma e IA Generativa da empresa. Fora do trabalho, construo um produto com IA, do banco de dados à tela.
+Comecei em 2004 instalando servidores e passei **mais de 8 anos como SRE** nos sistemas da Natura. Hoje cuido da arquitetura de plataforma e IA Generativa da empresa. Fora do trabalho, construo produtos com IA, do banco de dados à tela.
 
 ## Contribuições open source
 
@@ -19,9 +19,9 @@ Propus uma consulta para o [WAHA](https://github.com/devlikeapro/waha), API aber
 - **[WAHA #2448](https://github.com/devlikeapro/waha/pull/2448)** · TypeScript · endpoint `GET /api/{session}/status/privacy`, com testes
 - **[GOWS Plus #31](https://github.com/devlikeapro/gows-plus/pull/31)** · Go · chamada gRPC somente leitura que busca essa configuração no WhatsApp
 
-## Produto que estou construindo
+## Produtos que estou construindo
 
-O código é privado, mas dá para mostrar como funciona.
+O código é privado, mas dá para mostrar o que fazem.
 
 ### BeautyPro
 
@@ -35,6 +35,10 @@ Gestão para consultoras de beleza independentes: estoque, vendas, clientes, fin
 | Isola cada empresa | Várias empresas no mesmo banco, com testes de isolamento que bloqueiam o deploy |
 
 `Node.js` `PostgreSQL` `React` `Gemini` `Cloud Run` `GitHub Actions`
+
+### LogicDocAI
+
+Auditoria de comprovantes de entrega com IA: confere assinaturas, extrai os dados do documento e encaminha para revisão humana o que não consegue aprovar. Assistentes como o Claude também podem pedir a auditoria diretamente.
 
 ## Cases e palestras
 

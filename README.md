@@ -38,7 +38,7 @@ Gestão para consultoras de beleza independentes: estoque, vendas, clientes, fin
 
 ### LogicDocAI
 
-Auditoria de comprovantes de entrega com IA: confere assinaturas, extrai os dados do documento e encaminha para revisão humana o que não consegue aprovar. Assistentes como o Claude também podem pedir a auditoria diretamente.
+Auditoria de comprovantes de entrega com IA. Confere assinaturas e extrai dados. A análise para na primeira etapa que aprova o documento, para não gastar IA à toa. Também é um servidor MCP: assistentes como o Claude podem auditar documentos diretamente.
 
 ## Cases e palestras
 
